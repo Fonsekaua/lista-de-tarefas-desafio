@@ -1,0 +1,90 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+body{
+    background: #d4ebff;
+}
+header{
+    padding: 5px;
+}
+button {
+    cursor: pointer;
+}
+.todo_list{
+    margin: 0 auto;
+    width: 700px;
+    background: aliceblue;
+    padding: 10px;
+}
+.todo_header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+.todo_header button {
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background-color: rgba(0, 174, 255, 0.61);
+    color: whitesmoke;
+    font-weight: bold;
+}
+.criar_todos{
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: space-between;
+    gap:10px;
+    margin-bottom: 15px;
+
+}
+.criar_todos input {
+    width: 100%;
+    padding: 10px;
+    outline: none;
+    border: 1px solid #33333327;
+
+    border-radius: 5px;
+}
+.criar_todos button {
+    padding: 8px;
+    border: none;
+    border-radius: 5px;
+    background-color: rgba(0, 255, 157, 0.61);
+    font-weight: bold;
+    color: #333;
+}
+.todo_tarefa{
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: space-between;
+    gap:10px;
+    background-color: rgb(146, 255, 146);
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom:5px ;
+}
+.todo_tarefa p {
+    font-weight: bolder;
+    text-transform: capitalize;
+    color: rgb(0, 129, 0);
+}
+.todo_tarefa button {
+    width: 30px;
+    height:30px;
+    border-radius: 60px;
+    border: none;
+    font-weight: bolder;
+    background-color: rgb(255, 146, 146);
+    color: red;
+}
+
+.mark{
+    text-decoration: line-through;
+}
